@@ -1,16 +1,17 @@
 ## Hi there 👋
 
-<!--
-**AAliAsif/AAliAsif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Asif Ali**, a Computer Science student from Pakistan 🇵🇰  
+Passionate about building software and learning modern technologies.
 
-Here are some ideas to get you started:
+🔭 Currently learning: Data Structures & Algorithms  
+🌱 Interested in: Cloud Computing & Software Development  
+💻 Working with: C++, Java, Python  
+🤝 Open to: Collaboration & learning opportunities  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Projects
+- 🏨 Hotel Management System (Java)  
+- 🌐 Socket Programming Communication App  
+- ⚙️ C++ OOP & File Handling Projects  
+- 🐍 Python Logic & Automation Programs  
+
+⭐ Always learning, building, and improving.
